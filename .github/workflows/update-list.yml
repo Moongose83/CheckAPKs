@@ -1,0 +1,17 @@
+name: Aktualizace seznamu
+on:
+  schedule: [{cron: "17 4 * * *"}]
+  workflow_dispatch:
+  push: {paths: ["data/manual.json", "tools/**"]}
+permissions: {contents: write}
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages pyyaml && python3 tools/update_list.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add data/bad-apps.json
+          git diff --cached --quiet || (git commit -m "Aktualizace seznamu" && git push)
