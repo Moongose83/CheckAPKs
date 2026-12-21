@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sestaví data/bad-apps.json z veřejných zdrojů a z data/manual.json."""
-import datetime, json, pathlib, re, subprocess, sys, tempfile
+import csv, datetime, io, json, pathlib, re, subprocess, sys, tempfile
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -8,6 +8,10 @@ OUT = ROOT / "data" / "bad-apps.json"
 PKG = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$")
 ECHAP = "https://github.com/AssoEchap/stalkerware-indicators"
 MVT = "https://github.com/mvt-project/mvt-indicators"
+AMNESTY = "https://github.com/AmnestyTech/investigations"
+ISDI = "https://github.com/stopipv/isdi"
+BITDEFENDER = "https://github.com/bitdefender/malware-ioc"
+APPID = r"app:id\s*=\s*'([^']+)'"
 
 def download(repo):
     with tempfile.TemporaryDirectory() as tmp:
@@ -15,7 +19,7 @@ def download(repo):
         base = pathlib.Path(tmp).resolve()
         return {f.relative_to(base).as_posix(): f.read_text(encoding="utf-8", errors="replace")
                 for f in base.rglob("*")
-                if f.suffix in (".yaml", ".stix2") and f.is_file() and not f.is_symlink()}
+                if f.suffix in (".yaml", ".stix2", ".csv") and f.is_file() and not f.is_symlink()}
 
 def main():
     apps, certs = {}, {}
@@ -36,11 +40,23 @@ def main():
                 if category == "stalkerware":
                     certs.setdefault(str(c).upper(), {"sha1": str(c).upper(), "name": e["name"]})
 
-    for fname, text in sorted(download(MVT).items()):
-        if fname.endswith(".stix2"):
-            label = pathlib.PurePosixPath(fname).stem.replace("_", " ")
-            for p in re.findall(r"app:id\s*=\s*'([^']+)'", text):
-                add(p, label, "spyware", MVT)
+    for repo in (MVT, AMNESTY):
+        for fname, text in sorted(download(repo).items()):
+            if fname.endswith(".stix2"):
+                label = pathlib.PurePosixPath(fname).stem.replace("_", " ")
+                for p in re.findall(APPID, text):
+                    add(p, label, "spyware", repo)
+
+    # ISDi: bereme jen jednoznačné kategorie, "dual-use" jsou často běžné aplikace.
+    for row in csv.DictReader(io.StringIO(download(ISDI)["src/isdi/data/app-flags.csv"])):
+        if row["flag"] in ("stalkerware", "spyware") and row["store"] != "appstore":
+            add(row["appId"], row["title"], row["flag"], ISDI)
+
+    vapor = download(BITDEFENDER)["vapor_malware/packages.csv"]
+    for row in csv.DictReader(io.StringIO(vapor)):
+        p = row["Packages"].strip()
+        if not p.startswith(("com.google.", "com.android.")):
+            add(p, "Vapor (reklamní podvod a phishing)", "malware", BITDEFENDER)
 
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else None
     if old and len(apps) < 0.8 * len(old["apps"]):
