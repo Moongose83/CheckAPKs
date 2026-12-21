@@ -1,0 +1,3284 @@
+[
+ {
+  "package": "com.caduta.aisevsk",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.vpntool.androidweb",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.j2ca.callrecorder",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.codeword.docscann",
+  "name": "Bankovní malware TeaBot",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.virtualapps.universalsaver",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.techmediapro.photoediting",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.chestudio.callrecorder",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.casualplay.leadbro",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.utilsmycrypto.mainer",
+  "name": "Bankovní malware Ermac",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.cleaner.fixgate",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.olivia.openpuremind",
+  "name": "Bankovní malware DawDropper",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.myunique.sequencestore",
+  "name": "Bankovní malware DawDropper",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.flowmysequto.yamer",
+  "name": "Bankovní malware DawDropper",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.qaz.universalsaver",
+  "name": "Bankovní malware Ermac",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.luckyg.cleaner",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.scando.qukscanner",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.qrdscannerratedx",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.privacy.account.safetyapp",
+  "name": "Bankovní malware Vultur",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.pagnotto28.sellsourcecode.supercleaner",
+  "name": "Bankovní malware Sharkbot",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.moh.screen",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "Vizeeva.fast.cleaner",
+  "name": "Bankovní malware Octo",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.zynksoftware.docuscanapp",
+  "name": "Bankovní malware TeaBot",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.scanner.buratoscanner",
+  "name": "Bankovní malware TeaBot",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.anatolijserba.docscanner",
+  "name": "Bankovní malware Hydra",
+  "category": "malware",
+  "source": "https://trendmicro.com/en_us/research/22/g/examining-new-dawdropper-banking-dropper-and-daas-on-the-dark-we.html"
+ },
+ {
+  "package": "com.synexa.fileops.fileedge_organizerviewer",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/android-document-readers-and-deception-tracking-latest-updates-anatsa"
+ },
+ {
+  "package": "com.trend.bid",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/android-document-readers-and-deception-tracking-latest-updates-anatsa"
+ },
+ {
+  "package": "com.applicationsresearchgroup.docxploremanagerviewer",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/android-document-readers-and-deception-tracking-latest-updates-anatsa"
+ },
+ {
+  "package": "com.mvivhzsmq.gqrzqsubj",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/android-document-readers-and-deception-tracking-latest-updates-anatsa"
+ },
+ {
+  "package": "com.beautyplus.excetwa.camera",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.changer.voice.funappjokes",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.colour.syuhgbvcff",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.deotech.phots.poxtionas",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.des.keyboardros",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.dusw.funtes",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.funcolor.toucheffects",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.hwcolor.jinbao.rollingicon",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.keyborada.emoji.pokimon",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.kong.toouch.ass.iphoea",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.meme.rouijhhkl",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.messenger.sjdoifo",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.newyear.onekeyboard",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.nova.superkeyboard",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.photoxmotio.animateions",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.rollingworld.iconplus.comfun",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.sdkfj.uhbnji.dsfeff",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.tap.tap.duedd",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.times.backgiydnoty",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "com.windowspl.launcherwith",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "xa.photocc.opd_collage",
+  "name": "Joker (placené služby bez vědomí)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Joker"
+ },
+ {
+  "package": "chv.jrd.axiyby.ojs.xevjo",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.cgi.ygk.iozwrku.izgzw",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.enab.lockkeep",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.iigxuq.xueqe.horoscopepi",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.oimjqcnw.mngyz.kqhcrpy.xdrzs",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.pcnts.splicingpp",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.piphoto.pipsapp",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.snt.rubbishcleaner",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.svbo.oypvn.otpl",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.viewedites.showimg",
+  "name": "Krade hesla k Facebooku",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.PWS.Facebook"
+ },
+ {
+  "package": "com.grabjobs.google",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "com.id.nanoss.google",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "com.jobsfinder.google",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "com.yesapp.notpon",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "com.yourjobs.findjob1",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "jobs.online.goodz.app",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "online.jobs.allz.app",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1036"
+ },
+ {
+  "package": "com.dessertdreams.recipes",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.dualtext.compare",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.durakm.durak",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.fruitypic.editor",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.llx",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.score.time",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.word.count",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.youmus",
+  "name": "Falešná aplikace (podvod)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.FakeApp.1669"
+ },
+ {
+  "package": "com.billhub.apps",
+  "name": "MagicAd (vtíravé reklamy)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.MagicAd.1"
+ },
+ {
+  "package": "com.funbees.pighub",
+  "name": "MagicAd (vtíravé reklamy)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.MagicAd.1"
+ },
+ {
+  "package": "com.mushawara.iq",
+  "name": "MagicAd (vtíravé reklamy)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.MagicAd.1"
+ },
+ {
+  "package": "com.ultimate.highway.racer",
+  "name": "MagicAd (vtíravé reklamy)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.MagicAd.1"
+ },
+ {
+  "package": "com.weather.reportandforcast",
+  "name": "MagicAd (vtíravé reklamy)",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.MagicAd.1"
+ },
+ {
+  "package": "com.boatfront0",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.frontbynpxa",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.getsimple26",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.lineanysl",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.livetable88",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.lookfeetudnl",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.outway5",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.pointstorymyer",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.readmusic63",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.seeturn9",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.usold9",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "com.worktreegd",
+  "name": "Bankovní trojan Coper",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.BankBot.Coper"
+ },
+ {
+  "package": "ru.next.secure",
+  "name": "Backdoor",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Backdoor.916.origin"
+ },
+ {
+  "package": "ru.safezone.safeguard",
+  "name": "Backdoor",
+  "category": "malware",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Backdoor.916.origin"
+ },
+ {
+  "package": "com.qaz123789.serviceone",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "com.sbbqcfnvd.skgkkvba",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "com.securegroup.assistant",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "com.seplatmsm.skfplzbh",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "eugmx.xjrhry.eroreqxo",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "gqcvctl.msthh.swxgkyv",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "ouyudz.wqrecg.blxal",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "plnfexcq.fehlwuggm.kyxvb",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "xkeqoi.iochvm.vmyab",
+  "name": "Bankovní malware FakeCall",
+  "category": "malware",
+  "source": "https://github.com/Zimperium/IOC/tree/master/2024-10-FakeCall"
+ },
+ {
+  "package": "com.sitaram.robloxgame1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.sitaram.robloxgame3",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "netflixgamecontroller.uzair1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "netflixgamecontroller.uzair2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "xboxgame.abdul2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.react.fallguysgame1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.flintos.capcut2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.capcut.capvideoeditorapp58",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.shahdi.siri2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.shahdi.siri1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.keli.siriapp1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.keli.imessage3",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.shahdi.imessage2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.godwin.applehealth2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "huwaei.health1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "casinoplus.pindo3",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.aviator.aviatorgamejamantech2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.react.gta6game1",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.paypal.wallawalled11",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.premkumar.zelleapp5",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.premkumar.zelleapp2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.zelleapp.devnexus2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.mhd.zelleapp2",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "com.godwin.applepay3",
+  "name": "RewaFake (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/malicious-apps-google-play-store-adware-campaign/"
+ },
+ {
+  "package": "band.kr.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.dmb.media",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "dmb.onair.media",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "easy.kr",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.dmb.onair",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "livedmb.kr",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "stream.kr.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.breakingnews.player",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "jowonsoft.android.calendar",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.music.free.bada",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.musicdown",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "new.kr.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "baro.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "baro.live.tv",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "baro.onair.media",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.baro.dmb",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.live",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "newlive.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "onair.baro.media",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "freemusic.ringtone.player",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.app.allplayer",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.onair.shop",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "eight.krdmb.onair",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "free.kr",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.dmb.nine",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.live.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.live.onair",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.live.tv",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.media.onair",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "kr.onair.media",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "live.kr.onair",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "live.play.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "new.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "newlive.kr",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "onair.best",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.m.music.free",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "good.kr.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "new.music.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "play.com.apps",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.alltrot.player",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.trotmusic.player",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "best.kr.com",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.pado.music.mp3",
+  "name": "Clicker (reklamní podvod)",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/invisible-adware-unveiling-ad-fraud-targeting-android-users/"
+ },
+ {
+  "package": "com.anomenforyou.essentialhoroscope",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.littleray.skineditorforpeminecraft",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.vyblystudio.dotslinkpuzzles",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.autoclickrepeater.free",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.lakhinstudio.counteasycaloriecalculator",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.muranogames.easyworkoutsathome",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.regaliusgames.llinkgame",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.Ushak.NPHOROSCOPENUMBER",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.browgames.stepkeepereasymeter",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.shvetsStudio.trackYourSleep",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.devapps.soundvolumebooster",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.Osinko.HoroscopeTaro",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.Potap64.universalcalculator",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.accessibility.service",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.callllogbacup",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.dreammusic",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.statementsandservices",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.ui.clock",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.android.version.shared",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.kolomia.mineskineditor",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.turovskyi.magicofnumbers",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.orlovst.dots",
+  "name": "Backdoor Xamalicious",
+  "category": "malware",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/stealth-backdoor-android-xamalicious-actively-infecting-devices/"
+ },
+ {
+  "package": "com.appandutilitytools.fileqrutility",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/technical-analysis-anatsa-campaigns-android-banking-malware-active-google"
+ },
+ {
+  "package": "com.nfctnofxy.tmzcwkcjd",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/technical-analysis-anatsa-campaigns-android-banking-malware-active-google"
+ },
+ {
+  "package": "com.ultimatefilesviewer.filemanagerwithpdfsupport",
+  "name": "Bankovní malware Anatsa",
+  "category": "malware",
+  "source": "https://www.zscaler.com/blogs/security-research/technical-analysis-anatsa-campaigns-android-banking-malware-active-google"
+ },
+ {
+  "package": "com.lottemembers.android",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.Monthly23.SwipeBrickBreaker",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.realbyteapps.moneymanagerfree",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.skt.tmap.ku",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.co.lottecinema.lcm",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.ktmusic.geniemusic",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.cultureland.ver2",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.gretech.gomplayerko",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.megabox.mop",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.co.psynet",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "sixclk.newpiki",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.appsnine.compass",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.gomtv.gomaudio",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.gretech.gomtv",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.guninnuri.guninday",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.itemmania.imiapp",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.lotteworld.android.lottemagicpass",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.Monthly23.BounceBrickBreaker",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.Monthly23.InfiniteSlice",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.pump.noraebang",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.somcloud.somnote",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.whitecrow.metroid",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.co.GoodTVBible",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.co.happymobile.happyscreen",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.co.rinasoft.howuse",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "mafu.driving.free",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.wtwoo.girlsinger.worldcup",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.ac.fspmobile.cu",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.appsnine.audiorecorder",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.camera.catmera",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.cultureland.plus",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.dkworks.simple_air",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.lotteworld.ticket.seoulsky",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.Monthly23.LevelUpSnakeBall",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.nmp.playgeto",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.note.app.memorymemo",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.player.pb.stream",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.realbyteapps.moneya",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.wishpoke.fanciticon",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "marifish.elder815.ecloud",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.dtryx.scinema",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.kcld.ticketoffice",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.lotteworld.ticket.aquarium",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.lotteworld.ticket.waterpark",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.skt.skaf.l001mtm091",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "org.howcompany.randomnumber",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.aog.loader",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.gomtv.gomaudio.pro",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.NineGames.SwipeBrickBreaker2",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.notice.safehome",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "kr.thepay.chuncheon",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.curation.fantaholic",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.dtryx.cinecube",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.p2e.tia.tnt",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.health.bestcare",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.ninegames.solitaire",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.notice.newsafe",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.notii.cashnote",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.tdi.dataone",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.ting.eyesting",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.ting.tingsearch",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.celeb.tube.krieshachu",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "com.player.yeonhagoogokka",
+  "name": "Knihovna Goldoson (sběr dat)",
+  "category": "infected",
+  "source": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/goldoson-privacy-invasive-and-clicker-android-adware-found-in-popular-apps-in-south-korea/"
+ },
+ {
+  "package": "br.com.pitapps.pixmaniabrasil",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "cc.coastsamoa.slide.green",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "club.issued193911.currently.associated",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "co.candygas.theapp",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.QwekuDev.vdbrowser",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.ai.bfly",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.anime.checking.procedures",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bigtrea.scan.go",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bingo.dd.slotrain.bankrain",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bingo.joy.win.game",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bingo.win.wt.fun.game",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.blackgold.cwto21",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.blast.game.candy.candyblast",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.blonde.magnetic.place",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bubble.connect.bitconnect",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.bubble.connect.vvbubbleconnect",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.carnival.slot.treasure.slotparty",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.cash.em.app",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.celengan.moneytube",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.cloudmob.game.playtube",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.clover.bingo.cloverbingo",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.coinpusher.jackpot.king",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.crazy.plinko.winner.game",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.crew.assessment.frame.complex",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.ctrange.colochess",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.currency.dozer.currencydozer",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.dailystep.asd",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.digiwards.app",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.drawing.visual.twice",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.eclipse.gamonyapp",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.effective.start.solitaire",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.erancash.times",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.fantasy.crazy.pusher.coin",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.fevercentury.cake.swap",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.filter91.statement.lifestyle",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.food.match3d.puzzle",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.freediamonds.quickhitslots.vegas",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.funny.game.grscanner",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.game.fish.reworld",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.game.queenmatch",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.game.slot.masterdigger",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.game.tap.away.puzzle",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.gamereward.real.money.games",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.gopuzzlecash.android",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.gx.app.novelfun",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.in.mvbit",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.insta.cash.app",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.integralwall.playbox.box",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.june.survey.recorded",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.kelly.laws.ready.username",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.keyboard.governor.deliver.printing",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.kuaiyin.tick",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.make.moneywell.game",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.mania.slots.vegas.casino",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.memguru.pro",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.messages.offered.platform",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.minota.fruit.fruitbigbang",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.minota.fruitdropb",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.money_gun.earn.money.from.your.phone",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.myepic.mayamerge",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.novel.novelah",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.ohcashapp.android",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.oufa.reward",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.park.inc3d2022",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.play.starquiz.quiz",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.poprewards.app",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.prizes.cash_money_rewards",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.pusher.jackpot.lucky",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.ql.recovery.picpro",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.realgame.solitaire.arena",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.registered.author.chair",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.reweize.android",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.roaster.earn.easy",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.sandwishtube.asd",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.scanner.qr.myscanner",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.sermase.longertimer",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.sky.sea.cashzine",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.slots.win.money.bigcash2",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.starcoin.moremoney",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.stepwin.earn.walkmoney",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.surveycash.earn.cash.money.from.paid.surveys",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.surveyking.earn.money.from.surveys",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.swedswap.rewards",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.video.tubecbox",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.videowin.app",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.vodofun.royaldice",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.wallplay.coinvibe.android",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.water.sort.puzzle.master.captain",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.weather.rewards.forecast.money",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.words.money.win.cash.free.game",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.written.slide.bingotour",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.youth.youthrewards",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.yy.biu",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.yy.biugo.lite",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "crypto.aliens.bch",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "e.books.reading.apps",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "net.trendgames.play",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "run.sully1942.upload.employee",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "space.lattice1935.thoughts.times",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "step.counter.smart.walk.android",
+  "name": "Modul SpinOk (sběr souborů)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Spy.SpinOk"
+ },
+ {
+  "package": "com.cchl.baoweixiangrikui.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.bingrentjzy.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.chanchects.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.dingjichushi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.gdsclcus.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.gtavgl.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.guanlandazuozhan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.hjdtmdm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.htyjxz.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.huitiaoyuedeqiche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.jcddscd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.jiangshitafang.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.jiayuangongfangzhan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.jyztcbrd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.mayishengcunmoniqi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.motuocmsb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.tankepodizhen.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.ttbctprc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.wzyjqftpa.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.cchl.xfcfs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.bingrenrwfs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.btlxjpws.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.chaitaet.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.fzfjpts.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.haidaopis.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.hcrssscl.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.hejinfengbao.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.jiayouzhantingche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.jidayiqie.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.jimudeshijie.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.jujijshod.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.qiguaideshe.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.quanmintiaoyue.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.quannenglaosiji.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.xbhyqsws.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.xsrpdpmbr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.xytscd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.yqdjszdw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.yuanhejinfengbao.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.ywscdis.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.ccsk.zhensaicheds.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.game.cfquickhidenew.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.gaizhuangdazuozhan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.gongchengchejiashimoniqi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.haohuamotuoche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.tuanjierenzhe.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.wuzhuangyajieqiufan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.xiaomaolixianji.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.yiqidajiangshi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hs.zuihoudehaidao.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.debibca.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.djcsdr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.gdsclccr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.gtamcc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.guaishoupmw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.htjydba.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.luoma.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.nmotuomcfd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.piaoyicmd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.rsrdld.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.wlsctzfsc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.xytsedm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.yijiaotufa.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.yjbzat.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.zbsklrg.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hsrj.zhandoujiash.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.csasr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.feijishejisfwb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.fzfjam.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.gdschsc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.jcdddss.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.jssjdbg.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.jyztceds.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.kbphwddz.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.motuochessr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.xiangsuchijipsw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.xintanketjw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.xmlxjca.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.xsrpdpkcb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.yjbzos.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.zhscrm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.hxy.zuihaoshejige.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.ArmyBattle.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.btlxjpsbg.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.csccs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.csls3d.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.djcstr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.feijishejisffm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.feiyuedamaoxiany.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.fengkuanglueshizhe.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.htjydbrd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.jiangshiyefengkuang.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.jsdtzj.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.jyztcccpt.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.mhbaoshidazuozhan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.motuomlr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.mtcrgec.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.panshanods.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.qingsongduobi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.scglsj.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.shouhujiayuan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.tkpdzteb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.ttbccpdr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.woyaodanglaoban.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.wzyjqfactp.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.ydpksppr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.zhsccdr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.sns.zuihaosheji.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.btlxjpcb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.chanchefds.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.dazhanjiangshijuntuan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.fangzhenfeijijiashi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.gtagcl.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.hcrjjzzsse.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.huochairenshengsuo.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.jcddcdm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.jiqirenduizhan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.jiujieta.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.kachejiashimoniqi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.mtcrbtb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.ttbcerr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.wanghong.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.xintankestcb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.xiunv.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.xmlxjccd.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.xxlpdcms.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.yewaishengcun.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.yjbzrs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.zhebushikualan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.szlh.zhscfdc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.csata.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.djcsgc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.fzfjrap.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.gdscmsr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.haidaoisg.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.jssjrzi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.jtdrnrm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.kbphwcng.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.motuocmr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.shengcunwb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.wzyjqfstm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.xiangsuchijipcs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.xygdskfs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.yjbzas.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.yqdjsldb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.xstk.zhensaichescr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.chanchervdm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.cheliangjiashikaoshi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.chengshijietousaiche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.csbat.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.elshjdt.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.gzdzznba.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.haidaosoui.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.hcrssssch.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.jinjidezhengtai.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.jtdrstp.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.jujijszdc.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.kbphwcdw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.mengdongjielong.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.piaoyictr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.tankepodizhe.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.wlscwp.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.wzyjqfped.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.xsrpdpdf.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.xxlpdcsdw.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.yjbz.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.yly.ywscae.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.bentulixianji.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.csswat.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.fengkuangyouleyuan.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.guadangsaiche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.hbfcclcr.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.huochairenshengsuo.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.jcddcdm.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.jiantoudaren.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.jisulingyun.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.jujijsdzk.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.kbphwlccs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.mutouchaoren.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.shengcundaosidi.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.tejimotuoche.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.ttlxdzzpsf.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xiangsuchijipsb.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xiangsupmcs.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xintankebot.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xsrpdpbl.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xygdsf.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.xytsadt.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.zbsklmar.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ },
+ {
+  "package": "com.zjld.zhandoujise.huawei",
+  "name": "Modul Cynos (sběr údajů o telefonu)",
+  "category": "infected",
+  "source": "https://github.com/DoctorWebLtd/malware-iocs/tree/master/Android.Cynos"
+ }
+]
